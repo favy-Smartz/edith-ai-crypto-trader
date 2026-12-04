@@ -1,0 +1,6 @@
+{
+  "name": "EDITH AI Crypto Trader",
+  "description": "Institutional cryptocurrency trading gateway, AI market intelligence, risk controls, and live deployment approval workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
